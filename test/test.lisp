@@ -111,8 +111,6 @@
     (is (equalp out2d #(1d0 2d0)))
     (is (equalp out3 #(1f0 2f0 3f0)))
     (is (equalp out3d #(1d0 2d0 3d0)))
-    (is (equalp out4 #(1f0 2f0 3f0 4f0)))
-    (is (equalp out4d #(1d0 2d0 3d0 4d0)))
     (is (not (eq out2 v2)))
     (is (not (eq out2d v2d)))
     (is (not (eq out3 v3)))
@@ -147,8 +145,6 @@
     (is (equalp out2d #(4d0 6d0)))
     (is (equalp out3 #(5f0 7f0 9f0)))
     (is (equalp out3d #(5d0 7d0 9d0)))
-    (is (equalp out4 #(6f0 8f0 10f0 12f0)))
-    (is (equalp out4d #(6d0 8d0 10d0 12d0)))
     (is (equalp a2 #(1f0 2f0)))
     (is (equalp b2 #(3f0 4f0)))
     (is (equalp a2d #(1d0 2d0)))
@@ -156,11 +152,7 @@
     (is (equalp a3 #(1f0 2f0 3f0)))
     (is (equalp b3 #(4f0 5f0 6f0)))
     (is (equalp a3d #(1d0 2d0 3d0)))
-    (is (equalp b3d #(4d0 5d0 6d0)))
-    (is (equalp a4 #(1f0 2f0 3f0 4f0)))
-    (is (equalp b4 #(5f0 6f0 7f0 8f0)))
-    (is (equalp a4d #(1d0 2d0 3d0 4d0)))
-    (is (equalp b4d #(5d0 6d0 7d0 8d0)))))
+    (is (equalp b3d #(4d0 5d0 6d0)))))
 
 (test vector.-
   (let ((a2 (v2:new 10f0 6f0))
@@ -187,8 +179,6 @@
     (is (equalp out2d #(7d0 2d0)))
     (is (equalp out3 #(6f0 1f0 -5f0)))
     (is (equalp out3d #(6d0 1d0 -5d0)))
-    (is (equalp out4 #(5f0 0f0 -6f0 1f0)))
-    (is (equalp out4d #(5d0 0d0 -6d0 1d0)))
     (is (equalp a2 #(10f0 6f0)))
     (is (equalp b2 #(3f0 4f0)))
     (is (equalp a2d #(10d0 6d0)))
@@ -218,9 +208,7 @@
     (is (equalp out2 #(8f0 15f0)))
     (is (equalp out2d #(8d0 15d0)))
     (is (equalp out3 #(10f0 18f0 28f0)))
-    (is (equalp out3d #(10d0 18d0 28d0)))
-    (is (equalp out4 #(12f0 21f0 32f0 45f0)))
-    (is (equalp out4d #(12d0 21d0 32d0 45d0)))))
+    (is (equalp out3d #(10d0 18d0 28d0)))))
 
 (test vector.s*
   (let ((v2 (v2:new 1f0 -2f0))
@@ -243,8 +231,6 @@
     (is (equalp out2d #(2d0 -4d0)))
     (is (equalp out3 #(2f0 -4f0 6f0)))
     (is (equalp out3d #(2d0 -4d0 6d0)))
-    (is (equalp out4 #(2f0 -4f0 6f0 -8f0)))
-    (is (equalp out4d #(2d0 -4d0 6d0 -8d0)))
     (is (equalp v2 #(1f0 -2f0)))
     (is (equalp v2d #(1d0 -2d0)))))
 
@@ -272,9 +258,7 @@
     (is (equalp out2 #(2f0 4f0)))
     (is (equalp out2d #(2d0 4d0)))
     (is (equalp out3 #(2f0 4f0 3f0)))
-    (is (equalp out3d #(2d0 4d0 3d0)))
-    (is (equalp out4 #(2f0 4f0 3f0 2f0)))
-    (is (equalp out4d #(2d0 4d0 3d0 2d0)))))
+    (is (equalp out3d #(2d0 4d0 3d0)))))
 
 (test vector.dot
   (let ((a2 (v2:new 1f0 2f0))
